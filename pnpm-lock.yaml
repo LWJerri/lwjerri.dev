@@ -27,8 +27,8 @@ importers:
         specifier: 8.6.0
         version: 8.6.0(svelte@5.60.2)
       humanize-duration:
-        specifier: 3.33.2
-        version: 3.33.2
+        specifier: 3.36.1
+        version: 3.36.1
     devDependencies:
       '@sveltejs/adapter-vercel':
         specifier: 6.3.3
@@ -1170,8 +1170,8 @@ packages:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
     engines: {node: '>= 14'}
 
-  humanize-duration@3.33.2:
-    resolution: {integrity: sha512-K7Ny/ULO1hDm2nnhvAY+SJV1skxFb61fd073SG1IWJl+D44ULrruCuTyjHKjBVVcSuTlnY99DKtgEG39CM5QOQ==}
+  humanize-duration@3.36.1:
+    resolution: {integrity: sha512-bbbopuTnTvONUt3jFcYkxOnMmQL3XlYpi1zCE9h3GgjrwvoYZ3FGE5T0BTmp+QPNvfVOg/rmRfU+oTNr2eQfhQ==}
 
   husky@9.1.7:
     resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
@@ -2570,7 +2570,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  humanize-duration@3.33.2: {}
+  humanize-duration@3.36.1: {}
 
   husky@9.1.7: {}
 

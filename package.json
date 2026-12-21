@@ -41,7 +41,7 @@
     "clsx": "2.1.1",
     "embla-carousel-autoplay": "8.6.0",
     "embla-carousel-svelte": "8.6.0",
-    "humanize-duration": "3.33.2"
+    "humanize-duration": "3.36.1"
   },
   "devDependencies": {
     "@sveltejs/adapter-vercel": "6.3.3",
